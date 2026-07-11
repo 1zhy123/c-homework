@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u7F16\u7A0B\u4EE3\u7801\\\u4E60\u9898 5\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5308022B-AADF-4955-898C-12D600A8906F}|\u4E60\u9898 5\\\u4E60\u9898 5.vcxproj|D:\\\u7F16\u7A0B\u4EE3\u7801\\\u4E60\u9898 5\\\u4E60\u9898 5\\Practice 5.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{5308022B-AADF-4955-898C-12D600A8906F}|\u4E60\u9898 5\\\u4E60\u9898 5.vcxproj|solutionrelative:\u4E60\u9898 5\\Practice 5.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Practice 5.cpp",
+              "DocumentMoniker": "D:\\\u7F16\u7A0B\u4EE3\u7801\\\u4E60\u9898 5\\\u4E60\u9898 5\\Practice 5.cpp",
+              "RelativeDocumentMoniker": "\u4E60\u9898 5\\Practice 5.cpp",
+              "ToolTip": "D:\\\u7F16\u7A0B\u4EE3\u7801\\\u4E60\u9898 5\\\u4E60\u9898 5\\Practice 5.cpp",
+              "RelativeToolTip": "\u4E60\u9898 5\\Practice 5.cpp",
+              "ViewState": "AgIAAPYAAAAAAAAAAAAAAP0AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-01T09:37:36.272Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
